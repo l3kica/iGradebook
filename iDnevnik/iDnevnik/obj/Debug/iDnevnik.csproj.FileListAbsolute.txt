@@ -1,0 +1,40 @@
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\bin\Debug\iDnevnik.exe.config
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\bin\Debug\iDnevnik.exe
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\bin\Debug\iDnevnik.pdb
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.AssemblyReference.cache
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.Form1.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.LoginProfesor.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.LoginUcenik.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.Properties.Resources.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.GenerateResource.cache
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.CoreCompileInputs.cache
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.exe
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.pdb
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfIzostanci.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfOcena.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPocetna.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPrikaz.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPrikazIzostanaka.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikOcene.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikPocetna.resources
+C:\Users\1andOnly\source\repos\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikIzostanci.resources
+D:\Za Skolu\iDnevnik\iDnevnik\bin\Debug\iDnevnik.exe.config
+D:\Za Skolu\iDnevnik\iDnevnik\bin\Debug\iDnevnik.exe
+D:\Za Skolu\iDnevnik\iDnevnik\bin\Debug\iDnevnik.pdb
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.AssemblyReference.cache
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.Form1.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.LoginProfesor.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.LoginUcenik.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfIzostanci.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfOcena.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPocetna.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPrikaz.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.ProfPrikazIzostanaka.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.Properties.Resources.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikIzostanci.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikOcene.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.UcenikPocetna.resources
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.GenerateResource.cache
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.csproj.CoreCompileInputs.cache
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.exe
+D:\Za Skolu\iDnevnik\iDnevnik\obj\Debug\iDnevnik.pdb
